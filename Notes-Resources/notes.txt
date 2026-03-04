@@ -1,0 +1,4 @@
+Home and End to Jump to start of the line 
+Ctrl shift \ to jump to start and end of a bracket 
+Ctrl D to capture all instaces of a word 
+    Then type ( to get all instances inside of a bracket
