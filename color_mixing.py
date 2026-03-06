@@ -1,5 +1,4 @@
-
-# taken directly from github 
+# taken directly from github
 import matplotlib.pyplot as plt
 import numpy as np
 from sympy import *
